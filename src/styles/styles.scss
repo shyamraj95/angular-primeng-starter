@@ -1,0 +1,10 @@
+:root {
+  --app-primary: #0b5fff;
+  --app-surface: #fafafa;
+  --sidebar-width: 280px;
+}
+
+/* basic layout */
+body { margin:0; font-family: Inter, Roboto, Arial, sans-serif; background: var(--app-surface); color:#222; }
+.app-layout { display:flex; height:100vh; }
+.main-content { flex:1; padding:1rem; overflow:auto; }
